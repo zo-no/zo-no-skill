@@ -1,6 +1,6 @@
 # zo-no-skill
 
-Claude Code 写作相关 Skill 合集。
+Claude Code 写作与复盘 Skill 合集。
 
 ## 写作 Skills
 
@@ -46,3 +46,22 @@ Claude Code 写作相关 Skill 合集。
 
 ### deep-research
 通过结构化访谈和多维度分析（SWOT、5Why、利益相关方分析）产出 3000-5000 字深度调研报告。
+
+## 复盘 Skills
+
+| Skill | 描述 | 目录 |
+|-------|------|------|
+| `day-reflection` | 柳比歇夫式日复盘，时间统计+身份检查+明日行动 | `summary-skills/day-reflection/` |
+| `skill-manager` | 整理和迭代 Skills，分析价值给出保留/删除建议 | `summary-skills/skill-manager/` |
+
+### day-reflection
+基于结构化时间日志的日复盘。四层输出：
+1. **L1** 时间统计（六类时间分配 + 时间线可视化）
+2. **L2** 模式洞察（高效时段 + 时间黑洞 + 能量曲线）
+3. **L3** 身份检查（对比人生目标，犀利直接指出错位）
+4. **L4** 明日行动（只给一个可立即执行的小改变）
+
+支持 GetSeed 录音笔格式和手动记录格式。需先运行 `diary-builder` 补全时间线。
+
+### skill-manager
+扫描项目中所有 Skills，分析功能重叠度和使用价值，给出 🟢保留/🟡考虑/🔴删除 推荐，由用户决策后执行删除。
